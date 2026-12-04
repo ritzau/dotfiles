@@ -21,7 +21,9 @@ PROFILES = {
             "yq@latest"],
     "editor": ["tree-sitter@latest"],
     "go": ["go@latest"],
-    "rust": [],  # Rust remains owned by rustup, not this reconciler.
+    # The toolchain (cargo, rustfmt, rust-analyzer) is owned by rustup, not
+    # this reconciler; taplo is the TOML language server for Cargo.toml.
+    "rust": ["taplo@latest"],
     "python": [],
     "cpp": [],  # C/C++ compiler and clangd are system-provided.
     "lua": ["ubi:LuaLS/lua-language-server@latest"],

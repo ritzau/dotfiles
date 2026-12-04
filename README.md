@@ -61,7 +61,8 @@ are not adopted. Purge removes managed global selections, not shared mise
 version files. Core tools remain in `mise/config.toml` and are not purged.
 
 The reconciler requires Python 3.11+ (`tomllib`). Rust remains managed by
-rustup and C/C++ tooling by the OS; these profiles currently install no tools.
+rustup (`rustup component add rust-analyzer rustfmt clippy`) and C/C++ tooling
+by the OS; the rust profile adds only taplo, and cpp installs nothing.
 Go, web, Lua, shell, Bazel, Python editor support, Tree-sitter, and CLI extras
 are selectable. Language-specific tools installed outside mise (such as a
 pre-existing `gopls`) are not removed. Run `just doctor` to check editor tools.
